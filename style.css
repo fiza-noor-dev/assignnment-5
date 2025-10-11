@@ -1,0 +1,79 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #d41872
+}
+
+.container {
+  justify-content:center;
+  align-items: center;
+}
+
+.form-box {
+  background: #fff;
+  border-radius: 7px;
+  width: 280px;
+  text-align: center;
+}
+.form-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+.tabs {
+  display: flex;
+  margin-bottom: 20px;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.tabs button {
+  background: #f0f0f0;
+  font-weight: bold;
+}
+
+.tabs{
+  background: linear-gradient(135deg, #d41872);
+  color: #fff;
+}
+
+
+form input {
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 3p;
+}
+
+.forgot {
+  display: block;
+  text-align: left;
+  font-size: 10px;
+  color: #d41872;
+  margin-bottom: 10px;
+}
+.login-btn {
+  color: white;
+  font-size: 16px;
+}
+
+
+.signup-text {
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-text a {
+  color: #d41872;
+  text-decoration: none;
+  font-weight: bold;
+}
